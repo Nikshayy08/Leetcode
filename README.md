@@ -46,6 +46,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Nikshayy08/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/Nikshayy08/Leetcode/tree/master/0986-interval-list-intersections) |
 | [1288-remove-covered-intervals](https://github.com/Nikshayy08/Leetcode/tree/master/1288-remove-covered-intervals) |
+| [1314-matrix-block-sum](https://github.com/Nikshayy08/Leetcode/tree/master/1314-matrix-block-sum) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Nikshayy08/Leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nikshayy08/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Nikshayy08/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -91,6 +92,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Nikshayy08/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Nikshayy08/Leetcode/tree/master/0724-find-pivot-index) |
 | [0731-my-calendar-ii](https://github.com/Nikshayy08/Leetcode/tree/master/0731-my-calendar-ii) |
+| [1314-matrix-block-sum](https://github.com/Nikshayy08/Leetcode/tree/master/1314-matrix-block-sum) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Nikshayy08/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## String
 |  |
@@ -104,6 +106,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Nikshayy08/Leetcode/tree/master/0054-spiral-matrix) |
+| [1314-matrix-block-sum](https://github.com/Nikshayy08/Leetcode/tree/master/1314-matrix-block-sum) |
 ## Simulation
 |  |
 | ------- |
