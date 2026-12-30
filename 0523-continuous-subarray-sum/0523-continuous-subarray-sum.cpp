@@ -1,21 +1,21 @@
 class Solution {
 public:
     bool checkSubarraySum(vector<int>& nums, int k) {
+        unordered_map<int,int>mp;
+        mp.insert({0,-1});
+        int prefixSum = 0;
 
-        vector<int> prefix(nums.size()+1,0);
-        prefix[0] = 0;
-        for(int i=1 ; i<=nums.size() ; i++){
-            prefix[i] += nums[i-1] + prefix[i-1];
-        }
-        unordered_map<int,int> map;
-        map[0] = 0;
-        for(int i=1 ; i<=nums.size() ; i++){
-            int remainder = prefix[i]%k;
-            if(map.find(remainder)!=map.end()){
-                if(i-map[remainder]>=2)
+        for(int i=0 ; i<nums.size() ; i++){
+            prefixSum += nums[i];
+            int rem = prefixSum%k;
+            if(mp.find(rem)!=mp.end()){
+                if(i-mp[rem]>=2){
                     return true;
+                }
             }
-            map.insert({remainder,i});
+            else{
+                mp.insert({rem,i});
+            }
         }
         return false;
     }
